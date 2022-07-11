@@ -16,14 +16,14 @@ path method header body response
 
 ### HTTP Request
 ```
-GET /api/v1/chinasun/programlist
+GET http://localhost:3000/api/v1/chinasun/programlist
 ```
 
 ### Request
 #### Request Example
 查看所有節目資料
 ```
-GET /api/v1/chinasun/programlist
+GET http://localhost:3000/api/v1/chinasun/programlist
 ```
 
 ### Response
