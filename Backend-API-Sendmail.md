@@ -1,4 +1,4 @@
-## 統一的Response格式
+# 統一的Response格式
 ```json
 {
   "powerby": "iSunTV API v1.0.0",
@@ -8,31 +8,31 @@
   "payload": {}
 }
 ```
-## sendEmail
+# sendEmail
 寄送 Email 信件 - iSunTV 用戶回饋
 ```
 POST http://localhost:3000/api/v1/sendmail 
 ```
 
-### Request
-#### Request Example
+## Request
+### Request Example
 寄送 iSunTV 用戶回饋信件
 ```
 POST http://localhost:3000/api/v1/sendmail
 ```
-#### Request Headers
+### Request Headers
 ```
 Content-Type: application/json
 ```
-#### Request Parameters
+### Request Parameters
 ```json
 {
     "comment": "user's comment",
 }
 ```
 
-### Response
-#### Response Example
+## Response
+### Response Example
 ```json
 {
   "powerby": "iSunTV API v1.0.0",
