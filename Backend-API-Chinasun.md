@@ -1,6 +1,4 @@
-path method header body response
-
-## 統一的Response格式
+# 統一的Response格式
 ```json
 {
   "powerby": "iSunTV API v1.0.0",
@@ -11,23 +9,24 @@ path method header body response
 }
 ```
 
-## getProgramlist
+# getProgramlist
 查看所有節目表資料
 
-### HTTP Request
+## HTTP Request
 ```
 GET http://localhost:3000/api/v1/chinasun/programlist
 ```
 
-### Request
-#### Request Example
+## Request
+### Request Example
 查看所有節目資料
 ```
 GET http://localhost:3000/api/v1/chinasun/programlist
 ```
-
-### Response
-#### Response Example
+## Request Header
+（無）
+## Response
+### Response Example
 ```json
 {
   "powerby": "iSunTV API v1.0.0",
