@@ -20,7 +20,8 @@ POST http://localhost:3000/api/v1/sendmail
 ```
 POST http://localhost:3000/api/v1/sendmail
 ```
-
+#### Request Headers
+Content-Type: application/json
 #### Request Parameters
 ```json
 {
