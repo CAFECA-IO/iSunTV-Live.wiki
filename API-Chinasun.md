@@ -39,14 +39,14 @@ GET /api/v1/chinasun/programlist
 ```
 
 ## sendEmail
-寄送 Email 信件回覆 - iSunTV 信件回覆功能
+寄送 Email 信件 - iSunTV 用戶回饋
 ```
 POST /api/v1/sendmail 
 ```
 
 ### Request
 #### Request Example
-查看所有節目資料
+寄送 iSunTV 用戶回饋信件
 ```
 POST /api/v1/sendmail
 ```
