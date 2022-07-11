@@ -11,14 +11,14 @@
 ## sendEmail
 寄送 Email 信件 - iSunTV 用戶回饋
 ```
-POST /api/v1/sendmail 
+POST http://localhost:3000/api/v1/sendmail 
 ```
 
 ### Request
 #### Request Example
 寄送 iSunTV 用戶回饋信件
 ```
-POST /api/v1/sendmail
+POST http://localhost:3000/api/v1/sendmail
 ```
 
 #### Request Parameters
