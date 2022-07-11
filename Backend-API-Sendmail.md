@@ -1,3 +1,13 @@
+## 統一的Response格式
+```json
+{
+  "powerby": "iSunTV API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Human-readable medium",
+  "payload": {}
+}
+```
 ## sendEmail
 寄送 Email 信件 - iSunTV 用戶回饋
 ```
